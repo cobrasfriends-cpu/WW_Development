@@ -1,0 +1,13 @@
+{
+  "color": "#0099ff",
+  "footer": {
+    "text": "Your_Footer_Text_Here",
+    "iconURL": "Your_Footer_Icon_URL_Here"
+  },
+  "author": {
+    "name": "Your_Embed_Author_Name_Here",
+    "iconURL": "Your_Embed_Author_Icon_URL_Here"
+  },
+  "thumbnail": "Your_Embed_Thumbnail_URL_Here",
+  "timestamp": true
+}

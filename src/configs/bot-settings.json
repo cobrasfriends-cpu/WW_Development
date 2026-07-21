@@ -1,0 +1,23 @@
+{
+  "Token": "Your_Token_Here",
+  "ClientID": "Your_Client_ID_Here",
+  "GuildID": "Your_Guild_ID_Here",
+  "Status": {
+    "text": "with Discord.js",
+    "type": 0
+  },
+  "presence": 0,
+  "api": true,
+  "apiPort": 3001,
+  "sendStartupEmbed": true,
+  "startupChannel": "Your_Startup_Channel_ID_Here",
+  "embedColor": "#00ff00",
+  "startupOptions": {
+    "showBotInfo": true,
+    "showEvents": true,
+    "showCommands": true,
+    "showInviteLink": true,
+    "showSummary": true,
+    "showApiStatus": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "groups": {
+    "founder": {
+      "roleId": "Your_Founder_Role_ID_Here"
+    },
+    "admin": {
+      "roleId": "Your_Admin_Role_ID_Here"
+    }
+  },
+  "commands": {
+    "ping": {
+      "enabled": true,
+      "permissionGroup": ["founder", "admin"],
+      "name": "ping",
+      "description": "Check bot latency and response time",
+      "embed": {
+        "title": "🏓 Pong!",
+        "color": "#00ff00",
+        "fields": {
+          "roundTrip": {
+            "name": "📡 Round Trip Latency",
+            "inline": true
+          },
+          "websocket": {
+            "name": "💓 WebSocket Latency", 
+            "inline": true
+          },
+          "status": {
+            "name": "📊 Status",
+            "inline": false
+          }
+        },
+        "footer": {
+          "showUser": true,
+          "showAvatar": true
+        },
+        "timestamp": true
+      },
+      "messages": {
+        "loading": "🏓 Pinging...",
+        "disabled": "❌ This command is currently disabled.",
+        "noPermission": "❌ You don't have permission to use this command."
+      }
+    }
+  }
+}

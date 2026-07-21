@@ -1,0 +1,36 @@
+{
+  "name": "ping",
+  "description": "Check the bot's latency and response time",
+  "enabled": true,
+  "permissionGroup": ["members", "moderators", "admins"],
+  "messages": {
+    "disabled": "❌ The ping command is currently disabled.",
+    "noPermission": "❌ You don't have permission to use this command.",
+    "loading": "🏓 Pinging..."
+  },
+  "embed": {
+    "title": "🏓 Pong!",
+    "useGlobalColor": true,
+    "useGlobalThumbnail": true,
+    "useGlobalTimestamp": true,
+    "fields": {
+      "roundTrip": {
+        "name": "📡 Round Trip",
+        "inline": true
+      },
+      "websocket": {
+        "name": "🌐 WebSocket",
+        "inline": true
+      },
+      "status": {
+        "name": "📊 Status",
+        "inline": true
+      }
+    },
+    "footer": {
+      "showUser": true,
+      "showAvatar": true,
+      "fallbackToGlobal": true
+    }
+  }
+}
